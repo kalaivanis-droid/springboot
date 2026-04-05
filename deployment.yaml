@@ -16,4 +16,4 @@ spec:
       - name: student-app
         image: krishikaa399/student-app
         ports:
-        - containerPort: 8081
+        - containerPort: 8083
